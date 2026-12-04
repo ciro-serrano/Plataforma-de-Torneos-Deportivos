@@ -16,8 +16,8 @@ Torneos deportivos: los organizadores publican eventos con fecha, precio y cupos
 ## Instalación
 
 ```bash
-git clone URL_DE_TU_REPO
-cd NOMBRE_DE_LA_CARPETA
+git clone https://github.com/ciro-serrano/Plataforma-de-Torneos-Deportivos
+cd Plataforma-de-Torneos-Deportivos
 npm install
 ```
 
